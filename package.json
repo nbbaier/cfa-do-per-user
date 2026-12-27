@@ -12,17 +12,17 @@
     "check": "ultracite check"
   },
   "dependencies": {
-    "drizzle-orm": "^0.45.2",
-    "hono": "^4.12.23",
+    "drizzle-orm": "^0.45.4",
+    "hono": "^4.13.27",
     "uuidv7": "^1.2.1"
   },
   "devDependencies": {
     "@biomejs/biome": "2.4.15",
-    "@cloudflare/workers-types": "^4.20260603.1",
-    "@types/node": "^25.9.1",
+    "@cloudflare/workers-types": "^4.20260702.1",
+    "@types/node": "^25.9.13",
     "alchemy": "0.90.1",
-    "drizzle-kit": "^0.31.10",
-    "miniflare": "^4.20260601.0",
+    "drizzle-kit": "^0.31.11",
+    "miniflare": "^4.20260730.0",
     "typescript": "^6.0.3",
     "ultracite": "7.8.1"
   }
